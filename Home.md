@@ -5,7 +5,7 @@ Importit ist ein Tool um Stammdaten von Excel nach abas zu importieren.
 
 Es gibt 2 Version sie bestehen wegen einer Änderung im EDPEditor in der Version 2015r3
 
-Version 2012 - 2015r3: 
+Version 2012 - 2015r3: [Download bis 2015r2](https://github.com/tkellerm/importitnew/blob/version2012bis2015r2/documents/is.OWJAVA.IMPORTIT21.tgz?raw=true)
 
 Version ab 2015r3 : [Download ab 2015r3](https://github.com/tkellerm/importitnew/blob/master/documents/is.OWJAVA.IMPORTIT21.tgz?raw=true)
 
