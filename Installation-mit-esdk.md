@@ -1,0 +1,9 @@
+Zum Installieren der neuen Verison benötigt man den Installer vom abas esdk.
+Am besten hier herunterladen.
+[Installer Version 0.6.1](https://bintray.com/abas/abas-essentials-sdk/download_file?file_path=de%2Fabas%2Fesdk%2Finstaller%2F0.6.1%2Finstaller-0.6.1.zip)
+
+Die ZIP-Datei in das Mandant-Verzeichnis legen und entpacken:
+Wechsel in das entpackte Verzeichnis.
+Wechsel in das Verzeichnis bin
+zum Installieren dann den folgenden Befehl eingeben
+./esdk-installer -a Pfad zur Datei importitnew-standalone-app.jar  [-u abasuser] -p abaspwd
