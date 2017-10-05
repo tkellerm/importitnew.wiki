@@ -4,6 +4,8 @@ Am besten hier herunterladen.
 
 Die ZIP-Datei in das Mandant-Verzeichnis legen und entpacken:
 
+unzip -u [download-File]
+
 Wechsel in das entpackte Verzeichnis.
 
 Wechsel in das Verzeichnis bin
