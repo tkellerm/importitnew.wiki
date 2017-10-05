@@ -1,4 +1,7 @@
 Zum Installieren der neuen Verison benötigt man den Installer vom abas esdk.
+
+Bitte vorher das Verzeichnis owfw7 in den Arbeitsbereich eintragen.
+
 Am besten hier herunterladen.
 [Installer Version 0.6.9](https://bintray.com/abas/abas-essentials-sdk/download_file?file_path=de%2Fabas%2Fesdk%2Finstaller%2F0.6.9%2Finstaller-0.6.9.zip)
 
