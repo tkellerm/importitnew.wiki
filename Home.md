@@ -13,7 +13,8 @@ Version für Framework Arbeitsbereich owfw7
 (Achtung man braucht den Installer vom esdk, siehe Installanleitung) :   [Download ab 2016](https://github.com/tkellerm/importitnew/raw/appIntegration/importitnew-2.5.1-standalone-app.jar)
 
 Version für Testzwecke Beta (Version 3.0.1)
-Version 2017
+
+Version 2017 
 [Download 3.2017.1](https://github.com/tkellerm/importitnew/raw/appIntegration/importitnew-3.2017.1-standalone-app.jar)
 
 Version 2016 
