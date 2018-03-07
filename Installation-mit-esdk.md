@@ -18,3 +18,6 @@ Wechsel in das Verzeichnis bin
 zum Installieren dann den folgenden Befehl eingeben
 
 ./esdk-installer -a Pfad zur Datei importitnew-standalone-app.jar  [-u abasuser] -p abaspwd
+
+ab Version 0.9.0 
+./abas-app-installer -a Pfad zur Datei importitnew-standalone-app.jar  [-u abasuser] -p abaspwd
