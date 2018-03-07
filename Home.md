@@ -16,7 +16,7 @@ Version für Testzwecke Beta (Version 3.0.1)
 
 Version 2017 
 [Download 3.2017.1](https://github.com/tkellerm/importitnew/raw/appIntegration/importitnew-3.2017.1-standalone-app.jar)
-[Download 3.2017.2](https://github.com/tkellerm/importitnew/raw/appIntegration/importitnew-3.2017.1-standalone-app.jar) esdk-Version 0.9.0
+[Download 3.2017.2](https://github.com/tkellerm/importitnew/raw/appIntegration/importitnew-3.2017.2-standalone-app.jar) esdk-Version 0.9.0
 
 Version 2016 
 [Download 3.2016.1](https://github.com/tkellerm/importitnew/raw/appIntegration/importitnew-3.2016.1-standalone-app.jar)
