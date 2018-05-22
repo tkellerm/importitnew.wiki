@@ -5,7 +5,8 @@ Bitte vorher das Verzeichnis owfw7 in den Arbeitsbereich eintragen.
 Am besten hier herunterladen.
 [Installer Version 0.7.3](https://bintray.com/abas/abas-essentials-sdk/download_file?file_path=de%2Fabas%2Fesdk%2Finstaller%2F0.7.3%2Finstaller-0.7.3.zip)<br>
 [Installer Version 0.9.0](https://bintray.com/abas/abas-essentials-sdk/download_file?file_path=de%2Fabas%2Fesdk%2Finstaller%2F0.9.0%2Finstaller-0.9.0.zip)
-
+[Installer Version 0.10.1]
+(https://bintray.com/abas/abas-essentials-sdk/download_file?file_path=de%2Fabas%2Fesdk%2Finstaller%2F0.10.1%2Finstaller-0.10.1.zip)
 
 Die ZIP-Datei in das Mandant-Verzeichnis legen und entpacken:
 
