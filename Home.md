@@ -7,16 +7,17 @@ Es gibt 2 Version sie bestehen wegen einer Änderung im EDPEditor in der Version
 
 Version 2012 - 2015r3: [Download bis 2015r2](https://github.com/tkellerm/importitnew/blob/version2012bis2015r2/documents/is.OWJAVA.IMPORTIT21.tgz?raw=true)
 
-Version ab 2015r3 : [Download ab 2015r3](https://github.com/tkellerm/importitnew/blob/master/documents/is.OWJAVA.IMPORTIT21.tgz?raw=true)
+Version ab 2015r3 : [Download ab 2015r3](https://github.com/tkellerm/importitnew/blob/master/installationfiles/is.OWJAVA.IMPORTIT21_2015r3.tgz?raw=true)
 
 Version für Framework Arbeitsbereich owfw7 
-(Achtung man braucht den Installer vom esdk, siehe Installanleitung) :   [Download ab 2016](https://github.com/tkellerm/importitnew/raw/appIntegration/importitnew-2.5.1-standalone-app.jar)
+(Achtung man braucht den Installer vom esdk, siehe Installanleitung) :   
 
-Version für Testzwecke Beta (Version 3.0.1)
+Version 2016 
+[Download 3.2016.3](https://github.com/tkellerm/importitnew/blob/master/installationfiles/importitnew-3.2016.3-standalone-app.jar) esdk-Version 0.10.1
 
 Version 2017 
 [Download 3.2017.1](https://github.com/tkellerm/importitnew/raw/appIntegration/importitnew-3.2017.1-standalone-app.jar)esk-Version 0.7.3<br>
-[Download 3.2017.2](https://github.com/tkellerm/importitnew/raw/appIntegration/importitnew-3.2017.2-standalone-app.jar) esdk-Version 0.9.0
+[Download 3.2017.3](https://github.com/tkellerm/importitnew/blob/master/installationfiles/importitnew-3.2017.3-standalone-app.jar) esdk-Version 0.10.1
 
-Version 2016 
-[Download 3.2016.1](https://github.com/tkellerm/importitnew/raw/appIntegration/importitnew-3.2016.1-standalone-app.jar)
+Version 2018
+[Download 3.2018.3](https://ghttps://github.com/tkellerm/importitnew/blob/master/installationfiles/importitnew-3.2018.3-standalone-app.jar) esdk-Version 0.10.1
