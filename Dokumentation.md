@@ -1,1 +1,1 @@
-[Dokumentation](https://github.com/tkellerm/importitnew/blob/appIntegration/documentation/owimportitDocumentation/Dokumentation.html)
+[Dokumentation](https://github.com/tkellerm/importitnew/blob/master/documentation/owimportitDocumentation/Dokumentation.html)
