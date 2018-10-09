@@ -20,4 +20,4 @@ Version 2017
 [Download 3.2017.3](https://github.com/tkellerm/importitnew/blob/master/installationfiles/importitnew-3.2017.3-standalone-app.jar) esdk-Version 0.10.1
 
 Version 2018
-[Download 3.2018.3](https://github.com/tkellerm/importitnew/blob/master/installationfiles/importitnew-3.2018.3-standalone-app.jar) esdk-Version 0.10.1
+[Download 3.2018.3](https://github.com/tkellerm/importitnew/blob/master/installationfiles/importitnew-3.2018.3-standalone-app.jar?raw=true) esdk-Version 0.10.1
