@@ -21,6 +21,8 @@ Version 2017
 
 Version 2018
 [Download 3.2018.5](https://github.com/tkellerm/importitnew/blob/master/installationfiles/importitApp-3.2018.5-standalone-app.jar?raw=true) esdk-Version 0.12.17
+[Download 3.2018.7](https://github.com/tkellerm/importitnew/blob/master/installationfiles/importitApp-3.2018.7-standalone-app.jar?raw=true) esdk-Version 0.12.17
 
 Version 2019
 [Download 3.2019.5](https://github.com/tkellerm/importitnew/blob/master/installationfiles/importitApp-3.2019.5-standalone-app.jar?raw=true) esdk-Version 0.12.17
+[Download 3.2019.7](https://github.com/tkellerm/importitnew/blob/master/installationfiles/importitApp-3.2019.7-standalone-app.jar?raw=true) esdk-Version 0.12.17
