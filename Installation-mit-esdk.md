@@ -8,9 +8,11 @@ Am besten hier herunterladen.
 [Installer Version 0.10.1]
 (https://bintray.com/abas/abas-essentials-sdk/download_file?file_path=de%2Fabas%2Fesdk%2Finstaller%2F0.10.1%2Finstaller-0.10.1.zip)<br>
 [Installer Version 0.10.14]
-(https://bintray.com/abas/abas-essentials-sdk/download_file?file_path=de%2Fabas%2Fesdk%2Finstaller%2F0.10.14%2Finstaller-0.10.14.zip)
+(https://bintray.com/abas/abas-essentials-sdk/download_file?file_path=de%2Fabas%2Fesdk%2Finstaller%2F0.10.14%2Finstaller-0.10.14.zip)<br>
 [Installer Version 0.12.17]
-(https://bintray.com/abas/abas-essentials-sdk/download_file?file_path=de%2Fabas%2Fesdk%2Finstaller%2F0.12.21%2Finstaller-0.12.21.zip)
+(https://bintray.com/abas/abas-essentials-sdk/download_file?file_path=de%2Fabas%2Fesdk%2Finstaller%2F0.12.21%2Finstaller-0.12.21.zip)<br>
+[Installer Version 0.13.2]
+(https://bintray.com/abas/abas-essentials-sdk/download_file?file_path=de%2Fabas%2Fesdk%2Finstaller%2F0.13.2%2Finstaller-0.13.2.zip)
 
 
 Die ZIP-Datei in das Mandant-Verzeichnis legen und entpacken:
