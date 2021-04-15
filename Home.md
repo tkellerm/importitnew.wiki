@@ -26,3 +26,7 @@ Version 2018<br>
 Version 2019<br>
 [Download 3.2019.5](https://github.com/tkellerm/importitnew/blob/master/installationfiles/importitApp-3.2019.5-standalone-app.jar?raw=true) esdk-Version 0.12.17<br>
 [Download 3.2019.8](https://github.com/tkellerm/importitnew/blob/master/installationfiles/importitApp-3.2019.8-standalone-app.jar?raw=true) esdk-Version 0.13.2
+
+
+**Achtung **
+Die neueste Version wird beschrieben auf https://documentation.abas.cloud/de/importit/
