@@ -29,4 +29,5 @@ Version 2019<br>
 
 
 **Achtung **
+Die Versionen sind veraltet.
 Die neueste Version wird beschrieben auf https://documentation.abas.cloud/de/importit/
